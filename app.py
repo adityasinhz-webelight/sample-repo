@@ -11,11 +11,4 @@ def root():
 def health():
     return {"status": "healthy"}
 
-@app.pet()
-def as:
-    
-
-ascsj
-
-async func():
-    return as
+print(3/0)
