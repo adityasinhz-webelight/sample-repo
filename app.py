@@ -13,3 +13,9 @@ def health():
 
 @app.pet()
 def as:
+    
+
+ascsj
+
+async func():
+    return as
