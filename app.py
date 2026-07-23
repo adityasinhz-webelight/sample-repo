@@ -11,4 +11,5 @@ def root():
 def health():
     return {"status": "healthy"}
 
-@app.
+@app.pet()
+def as:
