@@ -10,5 +10,3 @@ def root():
 @app.get("/health")
 def health():
     return {"status": "healthy"}
-
-print(3/0)
