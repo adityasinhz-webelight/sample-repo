@@ -8,5 +8,5 @@ def root():
     return RedirectResponse("/docs")
 
 @app.get("/health")
-def health():
+def health() -> dict[str, str]:
     return {"status": "healthy"}
